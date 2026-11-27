@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-11-27T15:00+00:00",
+  "total": 20,
+  "resolved": 16,
+  "open": 4,
+  "overdue_open": 4,
+  "sla_compliant": 16,
+  "sla_compliance_percent": 100.0,
+  "median_resolution_hours": 1.1,
+  "average_resolution_hours": 2.9,
+  "categories": [
+    {
+      "name": "Acesso e identidade",
+      "count": 5
+    },
+    {
+      "name": "Rede e conectividade",
+      "count": 5
+    },
+    {
+      "name": "Estação de trabalho",
+      "count": 4
+    },
+    {
+      "name": "Impressão",
+      "count": 3
+    },
+    {
+      "name": "Software e licenças",
+      "count": 3
+    }
+  ],
+  "priorities": [
+    {
+      "name": "P2",
+      "count": 8
+    },
+    {
+      "name": "P3",
+      "count": 6
+    },
+    {
+      "name": "P1",
+      "count": 4
+    },
+    {
+      "name": "P4",
+      "count": 2
+    }
+  ],
+  "teams": [
+    {
+      "name": "N1",
+      "count": 15
+    },
+    {
+      "name": "N2",
+      "count": 5
+    }
+  ],
+  "channels": [
+    {
+      "name": "Portal",
+      "count": 9
+    },
+    {
+      "name": "E-mail",
+      "count": 6
+    },
+    {
+      "name": "Telefone",
+      "count": 5
+    }
+  ]
+}
